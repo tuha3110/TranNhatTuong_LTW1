@@ -1,37 +1,67 @@
 <?php
 require __DIR__ . "/includes/header.php";
+require_once __DIR__ . "/functions/common.php";
+
+// DANH SÁCH LAPTOP
+$laptops = [
+    ["id" => "LT001", "name" => "Dell Inspiron 15", "quantity" => 10, "price" => 16300000],
+    ["id" => "LT002", "name" => "HP Pavilion 14", "quantity" => 8, "price" => 17200000],
+    ["id" => "LT003", "name" => "Asus VivoBook 15", "quantity" => 12, "price" => 14500000],
+    ["id" => "LT004", "name" => "Lenovo IdeaPad 3", "quantity" => 7, "price" => 13500000],
+    ["id" => "LT005", "name" => "Acer Aspire 5", "quantity" => 9, "price" => 14000000],
+    ["id" => "LT006", "name" => "MacBook Air M2", "quantity" => 5, "price" => 22000000],
+    ["id" => "LT007", "name" => "MSI Modern 14", "quantity" => 6, "price" => 16500000],
+    ["id" => "LT008", "name" => "Dell Latitude 3420", "quantity" => 4, "price" => 18000000],
+    ["id" => "LT009", "name" => "HP ProBook 450", "quantity" => 3, "price" => 19500000],
+    ["id" => "LT010", "name" => "Asus TUF Gaming F15", "quantity" => 6, "price" => 25000000],
+];
+
+// DANH SÁCH PHỤ KIỆN MÁY TÍNH
+$accessories = [
+    ["id" => "PK001", "name" => "Chuột Logitech M331", "quantity" => 30, "price" => 320000],
+    ["id" => "PK002", "name" => "Bàn phím DareU EK87", "quantity" => 20, "price" => 690000],
+    ["id" => "PK003", "name" => "Tai nghe Logitech H111", "quantity" => 15, "price" => 250000],
+    ["id" => "PK004", "name" => "USB Kingston 64GB", "quantity" => 25, "price" => 180000],
+    ["id" => "PK005", "name" => "Lót chuột Gaming", "quantity" => 40, "price" => 120000],
+    ["id" => "PK006", "name" => "Webcam Logitech C270", "quantity" => 12, "price" => 550000],
+    ["id" => "PK007", "name" => "Loa vi tính SoundMax", "quantity" => 10, "price" => 750000],
+    ["id" => "PK008", "name" => "Hub USB 4 cổng", "quantity" => 18, "price" => 220000],
+    ["id" => "PK009", "name" => "Ổ cứng SSD 500GB", "quantity" => 14, "price" => 950000],
+    ["id" => "PK010", "name" => "Microphone USB", "quantity" => 8, "price" => 850000],
+];
 ?>
 
-    <!-- MAIN CONTENT -->
-    <main>
-        <div class="container">
 
-            <section class="section-content">
-                <h2>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</h2>
+<!-- MAIN CONTENT -->
+<main class="container my-5">
 
-                <p>
-                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis eum illo rem facilis eius quos accusamus cum! Neque odit voluptatem ullam, non voluptatum exercitationem libero rerum perferendis cupiditate recusandae at nam, reprehenderit ab nostrum delectus ea quod. Praesentium nihil autem odio at, debitis, vero nobis voluptate provident iure laborum ea veniam rem, excepturi voluptatibus incidunt expedita magni dicta exercitationem mollitia iusto laudantium? Beatae, vero. Rem sapiente alias obcaecati eum accusantium sit aliquid perspiciatis, odio nostrum ea provident, voluptate laborum amet, voluptates numquam? Nesciunt doloremque in totam et eos amet tenetur quae officiis, inventore repudiandae animi, voluptatum similique, necessitatibus laboriosam quis?
-                </p>
-            </section>
+    <!-- SECTION 1: LAPTOP -->
+    <section class="section-content mb-5">
 
-            <section class="section-content">
-                <h2>Lorem ipsum dolor sit amet consectetur.</h2>
+        <?php
+        showProductTable(
+            $laptops,
+            "Danh sách Laptop"
+        );
+        ?>
 
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, ut! Quisquam esse tenetur nesciunt dolorem nemo repellat asperiores nobis reprehenderit nihil culpa, ab unde ex eos perspiciatis suscipit rerum ducimus. Corrupti animi molestias aperiam sequi rerum, numquam exercitationem. Obcaecati voluptatum dolorem ducimus facere cumque unde aut maxime rerum sed enim repellat qui earum molestias iure cum itaque odio, tempora vitae omnis! Quae non quia, suscipit omnis necessitatibus voluptate commodi ad voluptatum enim aliquid consequuntur laudantium voluptatem voluptatibus, nisi ab deserunt placeat reiciendis error qui? Vitae dicta magnam cupiditate consectetur quae ducimus libero voluptatibus, neque distinctio quos! Aliquam facilis libero praesentium.
-                </p>
-            </section>
+    </section>
 
-            <section class="section-content">
-                <h2>Lorem ipsum dolor sit, amet consectetur adipisicing.</h2>
+    <!-- SECTION 2: PHỤ KIỆN -->
+    <section class="section-content mb-5">
 
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium reprehenderit eligendi vel! Quis, iure expedita facilis eaque eum, hic voluptatem asperiores, fugiat velit accusantium quas ipsum debitis laborum laudantium libero doloribus quia voluptates animi. Maiores consectetur, optio adipisci, voluptatem fugiat cumque aspernatur corrupti ducimus similique quibusdam eveniet, a molestiae dolor aperiam magni ipsum? In, veniam nesciunt aspernatur id excepturi expedita veritatis aperiam similique molestias. Dignissimos illo et officia quo exercitationem est repellat earum eius, labore aliquid porro excepturi odio eos dolores velit quasi ratione error placeat pariatur debitis rerum commodi nesciunt ut. Asperiores necessitatibus perferendis repudiandae animi veritatis iure ullam.
-                </p>
-            </section>
+        <?php
+        showProductTable(
+            $accessories,
+            "Danh sách Phụ kiện máy tính",
+            "VNĐ",
+            2
+        );
+        ?>
 
-        </div>
-    </main>
+    </section>
+
+</main>
 
 <?php
 require __DIR__ . "/includes/footer.php";
