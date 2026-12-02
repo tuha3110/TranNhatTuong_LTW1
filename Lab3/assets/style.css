@@ -1,0 +1,117 @@
+
+/* ===== HEADER ===== */
+.header {
+    background-color: #ffffff;
+    color: #16324F;
+    padding: 20px 0;
+}
+
+/* ===== NAVBAR ===== */
+.custom-navbar {
+    background-color: #16324F;
+    border-radius: 6px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+}
+
+/* Logo Navbar */
+.custom-navbar .navbar-brand {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Các liên kết */
+.custom-navbar .nav-link {
+    color: #e0eaf2;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+/* Hover */
+.custom-navbar .nav-link:hover {
+    color: #20B2AA;
+}
+
+/* Liên kết đang chọn */
+.custom-navbar .nav-link.active {
+    color: #20B2AA;
+}
+
+/* Dropdown */
+.custom-navbar .dropdown-menu {
+    background-color: #ffffff;
+}
+
+.custom-navbar .dropdown-item:hover {
+    background-color: #20B2AA;
+    color: white;
+}
+
+/* Ô tìm kiếm */
+.custom-navbar .form-control {
+    width: 180px;
+    border-radius: 4px;
+}
+
+/* Nút tìm kiếm */
+.btn-search {
+    color: #20B2AA;
+    border: 1px solid #20B2AA;
+}
+
+.btn-search:hover {
+    background-color: #20B2AA;
+    color: white;
+}
+
+/* Nút thu gọn trên điện thoại */
+.custom-navbar .navbar-toggler {
+    border-color: #20B2AA;
+}
+
+
+/* ===== MAIN CONTENT ===== */
+main {
+    min-height: 450px;
+    background-color: white;
+    padding: 40px 0;
+}
+
+.section-content {
+    margin-bottom: 35px;
+}
+
+.section-content h2 {
+    color: #212529;
+    margin-bottom: 15px;
+}
+
+.section-content p {
+    color: #555;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 35px 0 15px;
+}
+
+footer h5 {
+    color: #ffc107;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.copyright {
+    border-top: 1px solid #555;
+    padding-top: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
