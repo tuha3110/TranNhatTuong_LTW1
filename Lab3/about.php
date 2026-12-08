@@ -4,7 +4,6 @@
 require __DIR__ . "/includes/header.php";
 ?>
 
-<!-- MAIN CONTENT -->
 <main>
     <div class="container">
 

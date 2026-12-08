@@ -2,7 +2,6 @@
 
 class Student
 {
-
     public string $studentId;
     public string $fullName;
     public string $gender;
@@ -10,8 +9,7 @@ class Student
     public float $scoreHtml;
     public float $scoreCss;
     public float $scorePhp;
-
-
+    public string $className;
 
     public function __construct(
         string $studentId,
@@ -20,18 +18,18 @@ class Student
         int $birthYear,
         float $scoreHtml,
         float $scoreCss,
-        float $scorePhp
+        float $scorePhp,
+        string $className = ""
     ) {
         $this->studentId = $studentId;
-        $this->fullName = $fullName;
-        $this->gender = $gender;
+        $this->fullName  = $fullName;
+        $this->gender    = $gender;
         $this->birthYear = $birthYear;
         $this->scoreHtml = $scoreHtml;
-        $this->scoreCss = $scoreCss;
-        $this->scorePhp = $scorePhp;
+        $this->scoreCss  = $scoreCss;
+        $this->scorePhp  = $scorePhp;
+        $this->className = $className;
     }
-
-
 
     public function getTotalScore(): float
     {
@@ -39,8 +37,6 @@ class Student
             + $this->scoreCss
             + $this->scorePhp;
     }
-
-
 
     public function showInfo(): void
     {
@@ -65,6 +61,7 @@ class Student
     {
         return (int) date("Y") - $this->birthYear;
     }
+
     public function getAverage(): float
     {
         return $this->getTotalScore() / 3;
@@ -86,6 +83,7 @@ class Student
             return "Yếu";
         }
     }
+
     public function getScholarship(): bool
     {
         return $this->getAverage() >= 8.0
@@ -93,7 +91,4 @@ class Student
             && $this->scoreCss >= 7.0
             && $this->scorePhp >= 7.0;
     }
-
 }
-
-?>
