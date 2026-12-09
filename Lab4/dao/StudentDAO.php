@@ -33,6 +33,7 @@ class StudentDAO
 
         return $students;
     }
+
     public function getById(int $id)
     {
         $sql = "SELECT * FROM students WHERE id = ?";
@@ -58,7 +59,7 @@ class StudentDAO
 
         return $student;
     }
-    // Thêm sinh viên
+    
     public function insert(Student $student)
     {
         $sql = "INSERT INTO students(studentcode, fullname, phone, gender)
@@ -71,6 +72,31 @@ class StudentDAO
             $student->phone,
             $student->gender
         );
+
+        return $stmt->execute();
+    }
+    public function update(Student $student)
+    {
+        $sql = "UPDATE students
+                SET studentcode = ?, fullname = ?, phone = ?, gender = ?
+                WHERE id = ?";
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bind_param(
+            "ssssi",
+            $student->studentCode,
+            $student->fullName,
+            $student->phone,
+            $student->gender,
+            $student->id
+        );
+
+        return $stmt->execute();
+    }
+    public function delete(int $id)
+    {
+        $sql = "DELETE FROM students WHERE id = ?";
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bind_param("i", $id);
 
         return $stmt->execute();
     }

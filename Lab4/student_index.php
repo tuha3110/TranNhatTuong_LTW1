@@ -36,12 +36,19 @@ require_once __DIR__ . "/includes/header.php";
                         <td><?= $student->phone; ?></td>
                         <td><?= $student->gender; ?></td>
                         <td>
-                            <a href="student_detail.php?id=<?= $student->id; ?>" class="btn btn-info btn-sm">
+                            <a href="student_detail.php?id=<?= $student->id; ?>" class="btn btn-info btn-sm text-nowrap">
+                                Chi tiết
                             </a>
-                            <a href="#" class="btn btn-warning btn-sm">
+                            <a href="student_edit.php?id=<?= $student->id; ?>" class="btn btn-warning btn-sm text-nowrap">
+                                Sửa
                             </a>
-                            <a href="#" class="btn btn-danger btn-sm">
-                            </a>
+                            <form method="post" action="student_delete.php" class="d-inline"
+                                onsubmit="return confirm('Bạn có chắc chắn muốn xóa sinh viên <?= htmlspecialchars($student->fullName, ENT_QUOTES, 'UTF-8'); ?> không?');">
+                                <input type="hidden" name="id" value="<?= $student->id; ?>">
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    Xóa
+                                </button>
+                            </form>
                         </td>
                     </tr>
                     <?php
