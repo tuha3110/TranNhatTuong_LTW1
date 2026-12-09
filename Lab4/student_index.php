@@ -28,7 +28,7 @@ require_once __DIR__ . "/includes/header.php";
             <tbody>
                 <?php
                 foreach ($students as $key => $student) {
-                ?>
+                    ?>
                     <tr>
                         <td><?= ($key + 1); ?></td>
                         <td><?= $student->studentCode; ?></td>
@@ -36,18 +36,15 @@ require_once __DIR__ . "/includes/header.php";
                         <td><?= $student->phone; ?></td>
                         <td><?= $student->gender; ?></td>
                         <td>
-                            <a href="#" class="btn btn-info btn-sm">
-                                Chi tiết
+                            <a href="student_detail.php?id=<?= $student->id; ?>" class="btn btn-info btn-sm">
                             </a>
                             <a href="#" class="btn btn-warning btn-sm">
-                                Sửa
                             </a>
                             <a href="#" class="btn btn-danger btn-sm">
-                                Xóa
                             </a>
                         </td>
                     </tr>
-                <?php
+                    <?php
                 }
                 ?>
             </tbody>
